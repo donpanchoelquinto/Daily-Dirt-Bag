@@ -550,7 +550,7 @@ body.modal-open {
   }
 
   .news .news-card-media img.cafe-thumb {
-    object-position: center 78%;
+    object-position: center 100%;
   }
 }
 
@@ -619,6 +619,10 @@ body.modal-open {
 
 .article-hero img.frame-left {
   object-position: 22% center;
+}
+
+.article-hero img.cafe-hero {
+  object-position: 22% 100%;
 }
 
 .article-hero img.frame-right,
