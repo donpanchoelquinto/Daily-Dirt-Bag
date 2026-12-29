@@ -548,6 +548,10 @@ body.modal-open {
     min-height: 0;
     height: 200px;
   }
+
+  .news .news-card-media img.cafe-thumb {
+    object-position: center 78%;
+  }
 }
 
 /*--------------------------------------------------------------
